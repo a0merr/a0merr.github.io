@@ -221,6 +221,31 @@
         </article>
 
         <div class="cards">
+          <!-- As wide as the grid, the text beside a still of the office:
+               agent-hq.jpg is a frame of the public demo (the GIF in the
+               agent-hq-public repo's docs/). Retake it if the office's look
+               changes. -->
+          <article class="card wide">
+            <div class="wide-main">
+              <div class="card-top">
+                <p class="kicker">AI agents · Cloudflare</p>
+                <svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </div>
+              <h3><a class="stretched" href="https://github.com/a0merr/agent-hq-public">Agent HQ</a></h3>
+              <p>A live 3D office for my AI agents. Every Claude Code, Codex and Gemini CLI session and every scheduled bot gets a desk, and its robot shows whether it’s working, waiting on me, done or broken.</p>
+              <ul class="points">
+                <li>A Cloudflare Worker with D1, plus a Durable Object that relays a real PowerShell from the page to my PC over an outbound-only WebSocket, behind Cloudflare Access whose signed token the Worker checks itself.</li>
+                <li>Security-reviewed: no third-party script runs on the page (pinned, hash-checked copies), a strict CSP and per-address login limits.</li>
+                <li>A right-hand agent, Chief, reads every desk, restarts bots, hands work to project agents and writes briefs, and treats everything bots write as data, never as instructions.</li>
+                <li><a class="inner" href="https://agent-hq-demo.a0merr.workers.dev">Try the live demo</a>: every agent in it is simulated.</li>
+              </ul>
+              <p class="stack">JavaScript · three.js · Cloudflare Workers · D1 · Python</p>
+            </div>
+            <figure class="shot">
+              <img src="agent-hq.jpg" width="800" height="450" loading="lazy" alt="Agent HQ at night: a 3D office of glowing rooms with desks, robots at work and a name tag over each agent, from Claude Code sessions to scheduled bots.">
+            </figure>
+          </article>
+
           <article class="card">
             <div class="card-top">
               <p class="kicker">AI agents</p>

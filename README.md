@@ -23,6 +23,9 @@ when the projects change:
 
 - **siglint** - the demo run from that repo's README, verbatim.
 - **autolab** - `python quickstart.py` run in a clone, trimmed where marked.
+- **Agent HQ** - `agent-hq.jpg` is a frame of the public demo (the GIF in
+  agent-hq-public's `docs/`), cropped to the office. Retake it if the office's
+  look changes.
 - **axiom-backtest** - the walk-forward chart plots the per-fold OOS Sharpe
   from `docs/CASE_STUDY.md`. The bar heights live in `style.css` (the policy
   blocks `style=""`), the values in `index.html`'s tooltips and table.
@@ -36,6 +39,7 @@ when the projects change:
 | `favicon.ico`, `apple-touch-icon.png` | The same icon for clients that can't use an SVG, and for the iOS home screen. Re-export both if `favicon.svg` changes. |
 | `robots.txt`, `sitemap.xml` | Point search engines at the one page. |
 | `fonts/` | Geist and Geist Mono (Latin subset, variable weight), from Fontsource 5.3.0. SIL Open Font License; license texts alongside. |
+| `agent-hq.jpg` | The Agent HQ card's still of the office, 800×450. |
 | `og.png` | 1200×630 preview image shown when the link is shared (LinkedIn, Slack…). |
 | `og-card.html` | Source for `og.png`; the regenerate command is in its header comment. |
 | `.nojekyll` | Tells Pages to serve files as-is instead of running Jekyll. |
