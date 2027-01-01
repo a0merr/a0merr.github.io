@@ -172,7 +172,7 @@
         <div class="prose">
           <p class="prose-lead">I’m a cybersecurity-focused Computer Science student at the University of Louisville’s J.B. Speed School of Engineering, graduating in December 2027. What pulls me in is AI and autonomous agents — like a research agent that trains models, reads its own results, and rewrites its next experiment with no human in the loop.</p>
           <p>Secure, production-minded engineering runs through everything I build: auth and secrets handling, hardened CI, pinned dependencies, and tests that run against real infrastructure instead of mocks. I’d rather a tool tell me my strategy fails than flatter it.</p>
-          <p>Most of what I build is private — a personal LLM-dev sandbox, a voice-assistant fork, a self-developing <cite>Hearts of Iron IV</cite> AI in C#, sports-betting and prediction-market models, and automated trading bots. Happy to walk through any of them.</p>
+          <p>Most of what I build is private — a personal LLM-dev sandbox, a voice-assistant fork, a self-developing <cite>Hearts of Iron IV</cite> AI in C#, and prediction-market pricing analysis. Happy to walk through any of them.</p>
         </div>
       </div>
     </section>
@@ -244,6 +244,34 @@
             <figure class="shot">
               <img src="agent-hq.jpg" width="800" height="450" loading="lazy" alt="Agent HQ at night: a 3D office of glowing rooms with desks, robots at work and a name tag over each agent, from Claude Code sessions to scheduled bots.">
             </figure>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <p class="kicker">Intrusion detection</p>
+              <svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </div>
+            <h3><a class="stretched" href="https://github.com/a0merr/secstatus">secstatus</a></h3>
+            <p>Host intrusion detection for a Linux desktop: it learns which programs normally use the network and raises an alert when a new one does.</p>
+            <ul class="points">
+              <li>An eBPF probe sees every outbound TCP connect, with the command that made it.</li>
+              <li>Treats its own input as hostile: process names are sanitized before they reach the status panel.</li>
+            </ul>
+            <p class="stack">Python · eBPF · systemd</p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <p class="kicker">Network monitoring</p>
+              <svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </div>
+            <h3><a class="stretched" href="https://github.com/a0merr/netwatch">netwatch</a></h3>
+            <p>A network monitor for Windows and Linux that alerts when a program it hasn’t seen before connects out, or something connects in.</p>
+            <ul class="points">
+              <li>Checks who signed a program on Windows, and where its file lives on Linux.</li>
+              <li>So a fake <code>chrome.exe</code> in Downloads or a <code>curl</code> in <code>/tmp</code> stands out.</li>
+            </ul>
+            <p class="stack">Rust · Windows · Linux</p>
           </article>
 
           <article class="card">
@@ -448,7 +476,7 @@
             <div><dt>Languages</dt><dd>Python, C++, C, Java, C#, TypeScript, JavaScript, SQL</dd></div>
             <div><dt>AI / ML</dt><dd>PyTorch, NumPy, pandas, Anthropic API, agent orchestration, tool-use design</dd></div>
             <div><dt>Systems</dt><dd>Spring Boot, PostgreSQL, React, Node.js, Docker, GitHub Actions, Testcontainers, Linux</dd></div>
-            <div><dt>Security</dt><dd>Sigma rules, SARIF, detection as code, JWT and bcrypt, gitleaks, dependency pinning</dd></div>
+            <div><dt>Security</dt><dd>Sigma rules, SARIF, detection as code, eBPF, JWT and bcrypt, gitleaks, dependency pinning</dd></div>
           </dl>
 
           <h3 class="rows-title">Certifications</h3>
